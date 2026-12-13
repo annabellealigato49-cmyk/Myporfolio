@@ -736,6 +736,8 @@ footer {
   box-shadow: var(--shadow-md);
   transition: var(--transition);
   overflow: hidden;
+  max-width: 400px;
+  margin: 0 auto;
 }
 
 .project-card:hover {
@@ -792,11 +794,6 @@ footer {
   opacity: 0;
   visibility: hidden;
   transition: var(--transition);
-}
-
-.project-card:hover .project-popup {
-  opacity: 1;
-  visibility: visible;
 }
 
 .project-popup a {
